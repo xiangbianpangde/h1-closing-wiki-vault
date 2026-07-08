@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "757aefe9c1b1369a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f51c29a6c2a00836",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba4341549360eb8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "08-staging-vault/05-wiki/research/ge-ren-wiki/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4c1ebbbf8207db27",
+    "type": "split",
+    "children": [
+      {
+        "id": "a98f7c85ebb40c87",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3a0752be6c53ab1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e23836af7ce6c340",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "00c5de4dfd0ea4df",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c3485f2433c24617",
+    "type": "split",
+    "children": [
+      {
+        "id": "a89a980babb68f99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9160d580bc36048e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "08-staging-vault/05-wiki/research/ge-ren-wiki/index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "index 的反向链接列表"
+            }
+          },
+          {
+            "id": "8f6b2934b4de2924",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "08-staging-vault/05-wiki/research/ge-ren-wiki/index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "index 的出链列表"
+            }
+          },
+          {
+            "id": "036dc0d59531cbf6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "637f4c71abd083aa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "7a4a658b5c13875e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "08-staging-vault/05-wiki/research/ge-ren-wiki/index.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "index 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "ba4341549360eb8f",
+  "lastOpenFiles": [
+    "03-personal-wiki-个人Wiki/wiki_publisher实现计划与自审.md",
+    "03-personal-wiki-个人Wiki/wiki_publisher实现计划与自审.md.tmp.56584.ac039e409828",
+    "08-staging-vault/05-wiki/research/ge-ren-wiki/N1-个人知识管理（PKM）基础理念与经典方法.md",
+    "08-staging-vault/05-wiki/research/ge-ren-wiki/index.md",
+    "08-staging-vault/05-wiki/index.md"
+  ]
+}
